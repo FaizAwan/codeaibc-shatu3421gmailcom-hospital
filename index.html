@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SehatCare Clinic &amp; Hospital — Aap ki sehat, hamari zimmedari</title>
+<meta name="description" content="SehatCare Clinic & Hospital — OPD, doctors appointment, lab aur pharmacy. Book your appointment online." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg>
+      </span>
+      <span class="brand-text">SehatCare <small>Clinic &amp; Hospital</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#departments">Departments</a>
+      <a href="#timings">Timings</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-primary btn-sm" href="#book">Book Appointment</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Menu kholen">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="status-pill" id="statusPill" role="status">
+          <span class="status-dot" id="statusDot" aria-hidden="true"></span>
+          <span id="statusText">Status check ho raha hai…</span>
+        </p>
+        <h1>Aap ki sehat, <em>hamari</em> zimmedari.</h1>
+        <p class="hero-sub">SehatCare Clinic &amp; Hospital mein experienced doctors, modern lab aur 24/7 emergency — sab aap ke liye. Appointment online book karein, line mein lagne ki zaroorat nahi.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#book">Book Appointment</a>
+          <a class="btn btn-ghost" href="#doctors">Doctors dekhein</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>8</strong> Departments</li>
+          <li><strong>8</strong> Specialist Doctors</li>
+          <li><strong>7 din</strong> Weekly OPD</li>
+        </ul>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-card hero-card-main">
+          <svg viewBox="0 0 120 120" width="120" height="120" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="26" y="30" width="68" height="72" rx="8"/>
+            <path d="M60 52v28M46 66h28"/>
+            <path d="M44 30v-8h32v8"/>
+          </svg>
+          <p class="hero-card-title">OPD, Lab &amp; Pharmacy<br />ek hi chhat ke neeche</p>
+        </div>
+        <div class="hero-card hero-card-mini">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9A10 10 0 1 1 12 2v10l6.5 4"/></svg>
+          <p><strong id="heroClock">--:--</strong><br />Abhi ka waqt</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <header class="section-head">
+        <h2>Hamari Services</h2>
+        <p>Basic se advanced tak — aap ki tamam sehat ki zaroorat ek jagah.</p>
+      </header>
+      <div class="grid grid-4" id="servicesGrid"><!-- JS fills --></div>
+    </div>
+  </section>
+
+  <!-- DOCTORS -->
+  <section class="section section-alt" id="doctors">
+    <div class="container">
+      <header class="section-head">
+        <h2>Hamare Doctors</h2>
+        <p>Specialty, fees (PKR), din aur timing — search karein ya department filter lagayein.</p>
+      </header>
+      <div class="filter-bar">
+        <div class="field">
+          <label for="docSearch">Search</label>
+          <input type="search" id="docSearch" placeholder="Doctor ka naam ya specialty…" />
+        </div>
+        <div class="field">
+          <label for="docDept">Department</label>
+          <select id="docDept"><option value="">Sab departments</option></select>
+        </div>
+      </div>
+      <p class="demo-note">Demo data — sirf dikhane ke liye, real schedule nahi.</p>
+      <div class="grid grid-2" id="doctorsGrid"><!-- JS fills --></div>
+      <p class="empty-msg" id="doctorsEmpty" hidden>Koi doctor nahi mila. Search ya filter badal kar dekhein.</p>
+    </div>
+  </section>
+
+  <!-- DEPARTMENTS -->
+  <section class="section" id="departments">
+    <div class="container">
+      <header class="section-head">
+        <h2>Departments</h2>
+        <p>Har department mein trained staff aur modern equipment.</p>
+      </header>
+      <div class="grid grid-4" id="departmentsGrid"><!-- JS fills --></div>
+    </div>
+  </section>
+
+  <!-- TIMINGS -->
+  <section class="section section-alt" id="timings">
+    <div class="container">
+      <header class="section-head">
+        <h2>Weekly OPD Timings</h2>
+        <p>Aaj ka din highlight hai. Emergency 24/7 khuli rehti hai.</p>
+      </header>
+      <div class="table-wrap">
+        <table class="timings-table">
+          <thead>
+            <tr><th scope="col">Din</th><th scope="col">OPD Timing</th><th scope="col">Note</th></tr>
+          </thead>
+          <tbody id="timingsBody"><!-- JS fills --></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="section" id="book">
+    <div class="container booking-grid">
+      <div class="booking-copy">
+        <h2>Appointment Book Karein</h2>
+        <p>Form bharein — doctor ke available din ke mutabiq time slots khud generate honge. Confirm hone par reference number milega.</p>
+        <ul class="booking-points">
+          <li>Appointment confirm hone ke baad reception call karega.</li>
+          <li>Booking sirf demo hai — koi real appointment nahi banti.</li>
+          <li>Emergency ho to seedha 24/7 Emergency mein aayein.</li>
+        </ul>
+      </div>
+      <form class="booking-form card" id="bookingForm" novalidate>
+        <div class="field">
+          <label for="pName">Patient ka naam</label>
+          <input type="text" id="pName" name="pName" autocomplete="name" required />
+          <p class="field-error" id="errName" hidden></p>
+        </div>
+        <div class="field">
+          <label for="pMobile">Mobile number (03xx-xxxxxxx)</label>
+          <input type="tel" id="pMobile" name="pMobile" inputmode="tel" autocomplete="tel" placeholder="0300-1234567" required />
+          <p class="field-error" id="errMobile" hidden></p>
+        </div>
+        <div class="field">
+          <label for="pDoctor">Doctor</label>
+          <select id="pDoctor" name="pDoctor" required><option value="">Doctor chunein…</option></select>
+          <p class="field-error" id="errDoctor" hidden></p>
+        </div>
+        <div class="field">
+          <label for="pDate">Date</label>
+          <input type="date" id="pDate" name="pDate" required />
+          <p class="field-error" id="errDate" hidden></p>
+        </div>
+        <div class="field">
+          <label for="pSlot">Time slot</label>
+          <select id="pSlot" name="pSlot" required disabled><option value="">Pehle doctor aur date chunein</option></select>
+          <p class="field-hint" id="slotHint">Slots doctor ke available din par depend karte hain.</p>
+          <p class="field-error" id="errSlot" hidden></p>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Confirm Booking</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="container container-narrow">
+      <header class="section-head">
+        <h2>Aksar Poochay Jaane Wale Sawal</h2>
+        <p>FAQ — jo aksar patients poochte hain.</p>
+      </header>
+      <div class="faq-list" id="faqList"><!-- JS fills --></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <h2>Contact &amp; Location</h2>
+        <p class="contact-sub">Koi sawal ho? Hum se rabta karein — hum madad ke liye hazir hain.</p>
+        <ul class="contact-list">
+          <li>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+            <span><strong>Phone / UAN:</strong> 042-111-734-282 (demo)</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span><strong>Address:</strong> Main Boulevard, Model Town, Lahore (demo)</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <span><strong>Emergency:</strong> 24 ghante, 7 din khuli</span>
+          </li>
+        </ul>
+      </div>
+      <div class="contact-map card" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="42" height="42" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        <p>Google Map yahan lagega — publish ke baad apna address embed karein.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p><strong>SehatCare Clinic &amp; Hospital</strong> — Aap ki sehat, hamari zimmedari.</p>
+    <p class="footer-note">Is website ka sara data demo/sample hai. © 2024 SehatCare (demo project).</p>
+  </div>
+</footer>
+
+<!-- CONFIRMATION DIALOG -->
+<div class="modal-backdrop" id="confirmModal" hidden>
+  <div class="modal card" role="dialog" aria-modal="true" aria-labelledby="confTitle">
+    <div class="modal-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+    </div>
+    <h3 id="confTitle">Appointment Book Ho Gaya!</h3>
+    <p class="conf-ref">Reference No: <strong id="confRef">SC-0000</strong></p>
+    <p class="conf-msg" id="confMsg"></p>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-primary" id="copyMsgBtn">Message copy karein</button>
+      <button type="button" class="btn btn-ghost" id="closeModalBtn">Band karein</button>
+    </div>
+    <p class="copy-note" id="copyNote" hidden>Message clipboard par copy ho gaya ✓</p>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
